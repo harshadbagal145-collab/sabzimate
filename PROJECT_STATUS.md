@@ -1,20 +1,21 @@
-# SabziMate™ — Project Status & Antigravity Handoff Guide
+# FreshCut™ — Project Status & Antigravity Handoff Guide
 
 > **For Antigravity / Next Developer Session:** Read this file first when opening this workspace. It contains the full project goal, business rules, what is already completed, what remains to be built, and how to continue seamlessly.
 
 ---
 
 ## 1. Project Goal
-Build a modern, interactive customer website and lightweight operations backend for **SabziMate™** (*by Guruprasad Enterprises*), a hyperlocal **fresh, washed, peeled, and pre-cut vegetable service** in **Navi Mumbai**.
+Build a modern, interactive customer website and lightweight operations backend for **FreshCut™** (*by GreenLeaf Enterprises*), a hyperlocal **fresh, washed, peeled, and pre-cut vegetable service** in **Navi Mumbai**.
 
-### Verified Business Details (Extracted from `@sabzimate` Instagram Posters)
-- **Brand:** SabziMate™ by Guruprasad Enterprises
+### Mock Business Details (Demo / Prototype Mode)
+- **Brand:** FreshCut™ by GreenLeaf Enterprises
 - **Tagline:** *Fresh. Pre-Cut. Ready to Cook.* (Marathi: *ताज्या भाज्या... आनंदी आयुष्य!*)
-- **Location / Pickup Point:** Near Seawoods Railway Station East Entry, Nerul, Navi Mumbai
+- **Location / Pickup Point:** Near Seawoods Railway Station East Entry, Navi Mumbai
 - **Timings:** Home Delivery `4:00 PM – 5:00 PM` | Self-Pickup `5:00 PM – 9:00 PM`
 - **Ordering Rule:** **Order 1 Day Prior** (Vegetables are bought fresh every morning at 5:00 AM, then washed, cut, and delivered by evening).
-- **WhatsApp Order Number:** `9653608300` (`+91 9653608300`)
-- **Instagram:** `@sabzimate` (`https://www.instagram.com/sabzimate`)
+- **WhatsApp Order Number:** `9876543210` (`+91 98765 43210`)
+- **Email:** `hello@freshcutdemo.in`
+- **Instagram:** `@freshcut_demo`
 - **Delivery Zone Rules:**
   - **Nerul & Seawoods:** Free delivery on orders above `₹199` (`₹30` fee below `₹199`)
   - **CBD Belapur & Ulwe:** Free delivery on orders above `₹299` (`₹40` fee below `₹299`)
@@ -40,7 +41,7 @@ The **Phase 1 Interactive Frontend Prototype + Owner Admin Demo** is 100% built,
 | **Ready Mixes** | `src/components/CombosShowcase.jsx` | Highlights #28 Pulav, #29 Sambar, #30 Chinese, #31 Salad Mixes with one-click "Add All 4 Mixes (₹220)" |
 | **Menu Grid** | `src/components/CatalogSection.jsx` | Category tabs, instant search (EN/MR/#), quick filters (`Bestsellers`, `₹35 & Under`), cut-style dropdown, `+ Add` / stepper |
 | **How It Works & Contact** | `src/components/HowItWorksSection.jsx` | 3-step morning harvest story, Seawoods Station East location & timings, direct WhatsApp/Call/Instagram links |
-| **Cart & Checkout** | `src/components/CartDrawer.jsx` | Slide-over basket, area/slot/date picker, customer form, order confirmation receipt, and pre-filled WhatsApp checkout (`wa.me/919653608300`) |
+| **Cart & Checkout** | `src/components/CartDrawer.jsx` | Slide-over basket, area/slot/date picker, customer form, order confirmation receipt, and pre-filled WhatsApp checkout (`wa.me/919876543210`) |
 | **Owner Admin Demo** | `src/components/AdminDemoPanel.jsx` | Demo modal showing Incoming Orders, auto-aggregated **5 AM Mandi Purchase List**, and **Live Daily Price Editor** |
 | **Generated Assets** | `public/images/` | `hero-sabzimate.jpg` and `combos-prep.jpg` |
 | **Architecture Plan** | `PLAN_DATABASE_DEPLOYMENT_COSTING.md` | Summary of Supabase DB, deployment, and INR costing |
@@ -57,13 +58,13 @@ The **Phase 1 Interactive Frontend Prototype + Owner Admin Demo** is 100% built,
 2. **Replace Local Demo State with Live Supabase Queries:**
    - Fetch `catalog` from `products` table in `src/App.jsx`.
    - Save new orders from `CartDrawer.jsx` into `orders` + `order_items` (and upsert `customers` by phone).
-   - Protect `AdminDemoPanel` behind **Supabase Auth** (email/password login for Guruprasad Enterprises) with Row-Level Security (RLS) so only authenticated admins can edit prices or view all customer orders.
+   - Protect `AdminDemoPanel` behind **Supabase Auth** (email/password login for GreenLeaf Enterprises) with Row-Level Security (RLS) so only authenticated admins can edit prices or view all customer orders.
    - Add a `harvest_batches` cutoff check (e.g., lock tomorrow's batch after 10:00 PM).
 
 ### Phase 3: Production Deployment & Growth Features
 3. **Deploy Frontend:**
    - Push to GitHub and deploy on **Vercel** or **Cloudflare Pages** (₹0/month starter tier).
-   - Connect custom domain (e.g., `sabzimate.in`).
+   - Connect custom domain (e.g., `freshcut.in`).
 4. **Optional Enhancements:**
    - **UPI / Razorpay Checkout** (or static UPI QR code in confirmation modal).
    - **Automated WhatsApp Confirmations** via Meta WhatsApp Cloud API / Interakt / AiSensy.
@@ -74,7 +75,7 @@ The **Phase 1 Interactive Frontend Prototype + Owner Admin Demo** is 100% built,
 ## 4. How to Run After Unzipping at Home
 
 ```bash
-# 1. Open terminal in the extracted sabzimate folder
+# 1. Open terminal in the project folder
 npm install
 
 # 2. Start local development server

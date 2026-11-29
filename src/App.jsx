@@ -69,7 +69,7 @@ export default function App() {
   const [isAdminOpen, setIsAdminOpen] = useState(false);
   const [orders, setOrders] = useState(() => {
     try {
-      const saved = localStorage.getItem('sabzimate_demo_orders');
+      const saved = localStorage.getItem('freshcut_demo_orders');
       return saved ? JSON.parse(saved) : SEED_DEMO_ORDERS;
     } catch {
       return SEED_DEMO_ORDERS;
@@ -78,7 +78,7 @@ export default function App() {
 
   useEffect(() => {
     try {
-      localStorage.setItem('sabzimate_demo_orders', JSON.stringify(orders));
+      localStorage.setItem('freshcut_demo_orders', JSON.stringify(orders));
     } catch {
       // ignore storage errors
     }

@@ -85,8 +85,8 @@ export default function HeroSection({ lang }) {
           <div className="relative lg:col-span-6">
             <div className="relative overflow-hidden rounded-2xl border border-[#DDD7C3] bg-white p-1.5 shadow-xl shadow-emerald-950/5 sm:rounded-3xl sm:p-2">
               <img
-                src="/images/hero-sabzimate.jpg"
-                alt="Freshly washed, peeled and pre-cut vegetables by SabziMate"
+                src="/images/hero-freshcut.jpg"
+                alt="Freshly washed, peeled and pre-cut vegetables by FreshCut"
                 className="aspect-[16/11] w-full rounded-xl object-cover sm:aspect-[4/3] sm:rounded-2xl"
               />
               {/* Freshness promise strip: attached below image on mobile so photo isn't covered; floating overlay on sm+ */}

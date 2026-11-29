@@ -65,7 +65,7 @@ export default function CartDrawer({
 
   const buildWhatsAppText = (orderId) => {
     const lines = [
-      `*SabziMate Order ${orderId}*`,
+      `*FreshCut Order ${orderId}*`,
       `Name: ${customerName}`,
       `Phone: ${customerPhone}`,
       `Area: ${summary.zone.nameEn}`,
@@ -146,7 +146,7 @@ export default function CartDrawer({
                   ? 'ऑर्डर दर्ज हो गई!'
                   : 'ऑर्डर नोंदवली गेली!'
                 : lang === 'en'
-                ? 'Your SabziMate Basket'
+                ? 'Your FreshCut Basket'
                 : lang === 'hi'
                 ? 'आपकी सब्ज़ी टोकरी'
                 : 'तुमची भाजी बॅग'}
@@ -183,10 +183,10 @@ export default function CartDrawer({
                 </h3>
                 <p className="mt-1 text-xs text-[#435B4D]">
                   {lang === 'en'
-                    ? 'Click below to send this pre-filled order directly to SabziMate WhatsApp for confirmation.'
+                    ? 'Click below to send this pre-filled order directly to FreshCut WhatsApp for confirmation.'
                     : lang === 'hi'
-                    ? 'यह ऑर्डर सीधे SabziMate व्हाट्सएप पर भेजने के लिए नीचे क्लिक करें।'
-                    : 'खालील बटणावर क्लिक करून ही ऑर्डर थेट SabziMate व्हॉट्सॲपवर पाठवा.'}
+                    ? 'यह ऑर्डर सीधे FreshCut व्हाट्सएप पर भेजने के लिए नीचे क्लिक करें।'
+                    : 'खालील बटणावर क्लिक करून ही ऑर्डर थेट FreshCut व्हॉट्सॲपवर पाठवा.'}
                 </p>
               </div>
 

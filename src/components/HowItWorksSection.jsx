@@ -1,4 +1,4 @@
-import { Clock, MapPin, MessageCircle, PhoneCall } from 'lucide-react';
+import { Clock, Mail, MapPin, MessageCircle, PhoneCall } from 'lucide-react';
 import { BUSINESS_INFO, UI_COPY } from '../data/translations';
 
 function InstagramIcon({ className }) {
@@ -136,7 +136,7 @@ export default function HowItWorksSection({ lang }) {
                 <div className="mt-5 space-y-3">
                   <a
                     href={`https://wa.me/${BUSINESS_INFO.whatsappRaw}?text=${encodeURIComponent(
-                      'Hello SabziMate! I would like to place an order for tomorrow.'
+                      'Hello FreshCut! I would like to place an order for tomorrow.'
                     )}`}
                     target="_blank"
                     rel="noreferrer"
@@ -155,7 +155,18 @@ export default function HowItWorksSection({ lang }) {
                   >
                     <span className="inline-flex items-center gap-2.5">
                       <PhoneCall className="h-4 w-4 text-[#E8A317]" />
-                      <span>Call: +91 {BUSINESS_INFO.whatsappDisplay}</span>
+                      <span>Call: {BUSINESS_INFO.phoneDisplay}</span>
+                    </span>
+                    <span>→</span>
+                  </a>
+
+                  <a
+                    href={`mailto:${BUSINESS_INFO.email}`}
+                    className="flex w-full items-center justify-between rounded-2xl border border-white/15 bg-white/10 px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-white/15"
+                  >
+                    <span className="inline-flex items-center gap-2.5">
+                      <Mail className="h-4 w-4 text-emerald-300" />
+                      <span>Email: {BUSINESS_INFO.email}</span>
                     </span>
                     <span>→</span>
                   </a>

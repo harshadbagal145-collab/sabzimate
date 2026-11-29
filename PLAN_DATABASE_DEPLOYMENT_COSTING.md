@@ -1,4 +1,4 @@
-# SabziMate™ (by Guruprasad Enterprises) — Website, Database, Deployment & Costing Plan
+# FreshCut™ (by GreenLeaf Enterprises) — Website, Database, Deployment & Costing Plan
 
 Refer to the interactive storefront in `src/` and this plan for complete production architecture, Supabase PostgreSQL SQL schema, deployment instructions, and INR costing breakdown.
 

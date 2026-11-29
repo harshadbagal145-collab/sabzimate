@@ -21,7 +21,7 @@ export default function CombosShowcase({
             <div className="overflow-hidden rounded-2xl border border-[#DDD7C3] bg-white p-1.5 shadow-lg sm:rounded-3xl sm:p-2">
               <img
                 src="/images/combos-prep.jpg"
-                alt="SabziMate Ready-to-Cook Pulav, Sambar, Chinese and Salad Mixes"
+                alt="FreshCut Ready-to-Cook Pulav, Sambar, Chinese and Salad Mixes"
                 className="aspect-[16/11] w-full rounded-xl object-cover sm:aspect-[4/3] sm:rounded-2xl"
               />
             </div>

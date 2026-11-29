@@ -38,7 +38,7 @@ export default function AdminDemoPanel({
             <div className="flex items-center gap-2">
               <Database className="h-5 w-5 shrink-0 text-[#E8A317]" />
               <h2 className="font-display truncate text-base font-bold sm:text-lg">
-                Guruprasad Enterprises — Owner Admin Demo
+                GreenLeaf Enterprises — Owner Admin Demo
               </h2>
             </div>
             <p className="mt-0.5 line-clamp-1 text-[11px] text-emerald-200/80 sm:text-xs">
